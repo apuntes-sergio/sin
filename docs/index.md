@@ -5,9 +5,9 @@ description: Sistemas Informáticos - DAM
 
 Apuntes del módulo de **SI** (Sistemas Informáticos) para el ciclo formativo de grado superior de **DAM** (Desarrollo de Aplicaciones Multiplataforma).
 
-<!-- <figure markdown="span" align="center">
-  ![Image title](./imgs/LogoSGE.png){ width="25%"  }
-</figure> -->
+<figure markdown="span" align="center">
+  ![Logo SIN](./imgs/logoSIN.png){ width="25%"  }
+</figure>
 
 En este espacio encontrarás los contenidos del módulo organizados en **12 Unidades Didácticas** agrupadas en 4 bloques temáticos. El hilo conductor del curso es un **proyecto real**: montar la infraestructura informática completa de una empresa ficticia, desde el diseño de su red hasta la administración de sus sistemas y usuarios.
 

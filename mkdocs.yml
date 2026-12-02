@@ -101,48 +101,48 @@ nav:
 
 
   - Instalación de sistemas operativos de servidor privativos:
-    - 06_01_grupo_trabajo_dominio.md
-    - 06_02_instalacion_windows_server.md
-    - 06_03_configuracion_basica.md
-    - 06_04_servidor_router.md
-    - 06_05_discos.md
-    - 06_06_dominio.md
-    - 06_07_unir_cliente_dominio.md
-    - 06_08_documentar_instalacion.md
-    - 06_09_recordatorio_red.md
+    - ad/01_01_grupo_trabajo_dominio.md
+    - ad/01_02_instalacion_windows_server.md
+    - ad/01_03_configuracion_basica.md
+    - ad/01_04_servidor_router.md
+    - ad/01_05_discos.md
+    - ad/01_06_dominio.md
+    - ad/01_07_unir_cliente_dominio.md
+    - ad/01_08_documentar_instalacion.md
+    - ad/01_09_recordatorio_red.md
 
+#   - Administración de usuarios y grupos en Windows Server:
+#     - ad/02_01_objetos_dominios.md
+#     - ad/02_02_usuarios.md
+#     - ad/02_03_grupos.md
+#     - ad/02_04_equipos.md
+#     - ad/02_05_unidades_organizativas.md
+#     - ad/02_06_herramientas_administracion.md
+#     - ad/02_07_perfiles_usuarios.md
 
-  # - Administración de usuarios y grupos en Windows Server:
-  #   - 07_01_objetos_dominios.md
-  #   - 07_02_usuarios.md
-  #   - 07_03_grupos.md
-  #   - 07_04_equipos.md
-  #   - 07_05_unidades_organizativas.md
-  #   - 07_06_herramientas_administracion.md
-  #   - 07_07_perfiles_usuarios.md
-  # - Gestión de recursos compartidos en Windows Server:
-  #   - 08_01_permisos_derechos.md
-  #   - 08_02_servidor_archivos.md
-  #   - 08_03_compartir_impresoras.md
-  # - Directivas de grupo en Windows Server:
-  #   - 09_01_introduccion_directivas.md
-  #   - 09_02_creacion_directivas.md
-  #   - 09_03_herencia_directivas.md
-  #   - 09_04_configuacion_directivas_comunes.md
-  #   - 09_05_verificacion_problemas.md
-  # - Configuraciones avanzadas y adicionales:
-  #   - 09_11_configuraciones_adicionales.md
-  #   - 09_12_carpetas_compartidas_ocultas.md
-  #   - 09_13_cuotas_discos.md
-  #   - 09_14_servidor_dhcp.md
-  #   - 09_15_escritorio_remoto.md
-  #   - 09_16_redes_virtuales_VPN.md
-  #   - 09_17_rsat.md
-  #   - 09_18_backups.md
-  #   - 09_19_controlador_secundario.md
-  #   - 09_20_supervision_monitorizacion.md
-  #   - 09_21_servicios.md
-  #   - 09_22_actualizacion_despliegue.md  
+#   - Gestión de recursos compartidos en Windows Server:
+#     - ad/03_01_permisos_derechos.md
+#     - ad/03_02_servidor_archivos.md
+#     - ad/03_03_compartir_impresoras.md
+
+#   - Directivas de grupo y configuración avanzada:
+#     - ad/04_01_introduccion_directivas.md
+#     - ad/04_02_creacion_directivas.md
+#     - ad/04_03_herencia_directivas.md
+#     - ad/04_04_configuracion_directivas_comunes.md
+#     - ad/04_05_verificacion_problemas.md
+#     - ad/05_01_configuraciones_adicionales.md
+#     - ad/05_02_carpetas_compartidas_ocultas.md
+#     - ad/05_03_cuotas_discos.md
+#     - ad/05_04_servidor_dhcp.md
+#     - ad/05_05_escritorio_remoto.md
+#     - ad/05_06_redes_virtuales_VPN.md
+#     - ad/05_07_rsat.md
+#     - ad/05_08_backups.md
+#     - ad/05_09_controlador_secundario.md
+#     - ad/05_10_supervision_monitorizacion.md
+#     - ad/05_11_servicios.md
+#     - ad/05_12_actualizacion_despliegue.md
 
   # - Fundamentos de la Línea de Comandos en Linux:
   #   - 10_01_introducciom.md
